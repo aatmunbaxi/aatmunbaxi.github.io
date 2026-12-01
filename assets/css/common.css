@@ -513,3 +513,48 @@ table td {
     transition: stroke 0.2s ease-in-out;
     
 }
+
+
+/* ---- Mobile layout ---- */
+@media (max-width: 768px) {
+    html, body { overflow-x: hidden; }
+
+    .content {
+        margin: 0 0 3em;
+        padding: 0 0.75rem;
+        max-width: 100%;
+        min-width: 0;      /* body is a flex row; let the item shrink */
+        flex: 1 1 0;
+    }
+
+    header {
+        box-sizing: border-box;
+        padding: 0.4rem 0.6rem;
+        line-height: 2em;
+    }
+    header .main { font-size: 1.3rem; }
+
+    img { border-width: 0.25rem; height: auto; }
+    figure img { max-height: none; }
+
+    .left-margin-image,
+    .right-margin-image {
+        float: none;
+        width: 100%;
+        margin: 1em 0;
+        transform: none;
+    }
+
+    .sc-marginnote,
+    .sc-theorem-label { width: auto; margin-right: 0; }
+
+    .two-column { grid-template-columns: 1fr; gap: 1rem; }
+
+    .highlight, .highlight pre, pre { max-width: 100%; overflow-x: auto; }
+
+    table { display: block; max-width: 100%; overflow-x: auto; }
+    table td { padding: 0.5rem; }
+    p table th { padding: 0.3rem 0.5rem; }
+
+    .katex-display { overflow-x: auto; overflow-y: hidden; }
+}

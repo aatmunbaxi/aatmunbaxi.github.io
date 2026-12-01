@@ -12,7 +12,7 @@ code {
 
 pre code[class*="language-"] {
     -webkit-overflow-scrolling: touch;
-    overflow-x: true;
+    overflow-x: auto;
 
 }
 .highlight pre code[class*="language-"]::before {
